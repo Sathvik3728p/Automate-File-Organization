@@ -1,4 +1,4 @@
-# CodeAlpha_-Automate-File-Organization
+# Automate-File-Organization
 # 📂 Move `.jpg` Files (Python)
 
 ## 📌 Overview
